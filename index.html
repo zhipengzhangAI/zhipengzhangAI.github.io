@@ -58,7 +58,7 @@
                                         I am committed to supporting exceptional individuals like you and helping you achieve your academic and professional goals.
                                     </p>
                                     <p>
-                                        <span style="color:red;">长期招聘远程科研实习生，需有一定AI基础。请参考上述小红书链接查看我和学生相处风格，希望有同频的学生。此外，具身智能方向也和合作公司共同招聘可转正入职的实习生。本科实习期间表现好的每个月可以报销vibecoding。</span> 
+                                        <span style="color:red;">长期招聘远程科研实习生，需有一定AI基础。请参考上述小红书链接查看我和学生相处风格，希望有同频的学生。此外，具身智能方向也和合作公司共同招聘可转正入职的实习生。</span>
                                         
                                     </p>
                                     
@@ -71,8 +71,11 @@
                         <tbody>
                             <tr>
                                 <td style="padding:20px;width:100%;vertical-align:middle">
-                                    <h2>News</h2>
+                                    <h2 id="news">News</h2>
                                     <ul> 
+                                        <li><b>[2026.11]</b> 🎉 We won the closed-loop testing track for end-to-end driving models in high-fidelity Gaussian simulation at the OnSite National Autonomous Driving Challenge. The challenge is jointly guided by the National Natural Science Foundation of China and the China Society of Automotive Engineers.</li>
+                                        <li><b>[2026.11]</b> 🎉 <a href="https://arxiv.org/abs/2611.09124" target="_blank" rel="noopener">A²-MEAS</a> ranked first among open-source methods on RoboTwin 2.0. In the <a href="https://behavior.stanford.edu/challenge/index.html">2026 BEHAVIOR Challenge</a>, organized by Fei-Fei Li’s team at Stanford, our A²-MEAS and A²-WLA entries placed fourth and fifth worldwide, respectively. We were the only university-led team in the top five.</li>
+                                        <li><b>[2026.10]</b> 🎉 Serving as the Area Chair of ACL ARR.
                                         <li><b>[2026.10]</b> 🎉 1 paper is accepted by IJCV (<a href="https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.176523315.56439138/v1" target="_blank">Survey of general end-to-end autonomous driving: A unified perspective</a> ).
                                         <li><b>[2026.09]</b> 🎉 2 papers are accepted by NeurIPS 2026 (Feedforward Scene Reconstruction for Autonomous Driving; Compositional Generalization in Embodied Action Models) (rough reviews, fucking bad results 😮‍💨).
                                         <li><b>[2026.09]</b> 🎉 1 paper is accepted by IEEE TGRS (Unified Novel Architectural Paradigm for Remote Sensing Change Detection).
@@ -134,6 +137,63 @@
        <!-- ================== Selected Publications ================== -->
 <table style="width:100%;border:0;border-spacing:0;margin:auto;">
   <tbody>
+    <!-- A²-MEAS -->
+      <tr id="a2meas" style="display: flex; align-items: stretch;">
+        <td style="padding: 20px; width: 25%; display: flex; align-items: center; justify-content: center;">
+            <div style="width: 100%;">
+                <img src="images/a2meas.jpg" alt="A²-MEAS coordinates task reasoning, diagnosis, and action correction." style="width: 100%; height: auto; object-fit: contain;">
+            </div>
+        </td>
+        <td style="padding: 20px; width: 75%; max-width: 75%; display: flex; flex-direction: column; justify-content: center;">
+            <a href="https://arxiv.org/abs/2611.09124">
+                <span class="papertitle">A²-MEAS: Toward the Era of Agentic Embodied Intelligence</span>
+            </a>
+            <div>
+                Chao Liang, Ke Chen, Fengxiaoxiao Li, Shibo Huang, Yufeng Sun, Zhaokai Yin, Jianhuan Lai, Haozhe Feng, Chenghuan Jia, <strong>Zhipeng Zhang<sup>&#x2709;</sup></strong>
+            </div>
+            <em>arXiv, 2026</em>
+            <p>We introduce A²-MEAS, a multi-agent framework for long-horizon robot manipulation. When execution goes off track, diagnostic agents use the robot’s observations and action history to guide its next attempt. The system achieves 95.05% average success on RoboTwin 2.0.</p>
+        </td>
+    </tr>
+
+    <!-- WAVE-0 -->
+      <tr id="wave-0" style="display: flex; align-items: stretch;">
+        <td style="padding: 20px; width: 25%; display: flex; align-items: center; justify-content: center;">
+            <div style="width: 100%;">
+                <img src="images/wave-0.jpg" alt="WAVE-0 trains a latent world model and uses its predictions to guide robot actions." style="width: 100%; height: auto; object-fit: contain;">
+            </div>
+        </td>
+        <td style="padding: 20px; width: 75%; max-width: 75%; display: flex; flex-direction: column; justify-content: center;">
+            <a href="https://arxiv.org/abs/2610.18568">
+                <span class="papertitle">WAVE-0: Bridging VLA Policies and WAMs with Lightweight Latent Future Prediction</span>
+            </a>
+            <div>
+                Haomin Wang, Anqiong Ji, Ke Wang, Zhongshan Liu, Ru Ying, Ran Zheng, <strong>Zhipeng Zhang<sup>&#x2709;</sup></strong>
+            </div>
+            <em>arXiv, 2026</em>
+            <p>We introduce WAVE-0, a vision-language-action policy that anticipates the effects of a planned action. A 257M-parameter world model predicts future visual features that guide action generation, yielding 91.47% success on RoboTwin 2.0.</p>
+        </td>
+    </tr>
+
+    <!-- MOON -->
+      <tr id="moon" style="display: flex; align-items: stretch;">
+        <td style="padding: 20px; width: 25%; display: flex; align-items: center; justify-content: center;">
+            <div style="width: 100%;">
+                <img src="images/moon.png" alt="MOON detects deviations, clears visual history, and activates a recovery policy." style="width: 100%; height: auto; object-fit: contain;">
+            </div>
+        </td>
+        <td style="padding: 20px; width: 75%; max-width: 75%; display: flex; flex-direction: column; justify-content: center;">
+            <a href="https://arxiv.org/abs/2610.33546">
+                <span class="papertitle">MOON: Learning When to Forget and How to Move On in Vision-and-Language Navigation</span>
+            </a>
+            <div>
+                Jingmeng Zhou, Seson Sun, Binyao Xu, Lingming Zhang, Hanshi Wang, Fudong Ge, Weiming Hu, Jin Gao, <strong>Zhipeng Zhang<sup>&#x2709;</sup></strong>
+            </div>
+            <em>arXiv, 2026</em>
+            <p>We present MOON, a method for recovering from wrong turns in vision-and-language navigation. A learned detector decides when to clear visual history and activate a recovery policy, improving success by 5.2 percentage points on R2R-CE and 6.0 points on English RxR-CE.</p>
+        </td>
+    </tr>
+
     <!-- infivggt -->
       <tr style="display: flex; align-items: stretch;">
         <td style="padding: 20px; width: 25%; display: flex; align-items: center; justify-content: center;">
@@ -325,44 +385,6 @@
         </td>
     </tr>
     
-    <!-- VastTrack -->
-    <tr style="display: flex; align-items: stretch;">
-        <td style="padding: 20px; width: 25%; display: flex; align-items: center; justify-content: center;">
-            <div style="width: 100%;">
-                <img src='images/vast.jpg' style="width: 100%; height: auto; object-fit: contain;">
-            </div>
-        </td>
-        <td style="padding: 20px; width: 75%; max-width: 75%; display: flex; flex-direction: column; justify-content: center;">
-            <a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/ec17a52ea4d42361ce8dde2e17dcea05-Abstract-Datasets_and_Benchmarks_Track.html">
-                <span class="papertitle">VastTrack: Vast Category Visual Object Tracking</span>
-            </a>
-            <div>
-                Liang Peng, Junyuan Gao, Xinran Liu, Weihong Li, Shaohua Dong, <strong>Zhipeng Zhang</strong>, Heng Fan, Libo Zhang
-            </div>
-            <em>NeurIPS, 2024</em>
-            <p><strong>VAST</strong> is the largest visual tracking benchmark to date.</p>
-        </td>
-    </tr>
-    
-    <!-- AUNet -->
-    <tr style="display: flex; align-items: stretch;">
-        <td style="padding: 20px; width: 25%; display: flex; align-items: center; justify-content: center;">
-            <div style="width: 100%;">
-                <img src='images/deepfake.jpg' style="width: 100%; height: auto; object-fit: contain;">
-            </div>
-        </td>
-        <td style="padding: 20px; width: 75%; max-width: 75%; display: flex; flex-direction: column; justify-content: center;">
-            <a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Bai_AUNet_Learning_Relations_Between_Action_Units_for_Face_Forgery_Detection_CVPR_2023_paper.pdf">
-                <span class="papertitle">AUNet: Learning Relations Between Action Units for Face Forgery Detection</span>
-            </a>
-            <div>
-                Weiming Bai, Yufan Liu*, <strong>Zhipeng Zhang*</strong>, Bing Li, Weiming Hu
-            </div>
-            <em>CVPR, 2023</em>
-            <p><strong>AUNet</strong> proposes the Action-Units Relation Learning framework to improve the generality of forgery (deepfake) detection.</p>
-        </td>
-    </tr>
-    
     <!-- Ocean -->
     <tr style="display: flex; align-items: stretch;">
         <td style="padding: 20px; width: 25%; display: flex; align-items: center; justify-content: center;">
@@ -420,7 +442,7 @@
                                 </td>
                                 <td width="75%" valign="center">
                                     <a href="https://www.shlab.org.cn/">AI School of Shanghai Jiaotong University</a>
-                                    <p>Assistant Professor, 2025.04</p>
+                                    <p>Associate Professor, 2025.04</p>
                                 </td>
                             </tr>
                             <tr>
@@ -476,13 +498,10 @@
                     <table width="100%" align="center" border="0" cellpadding="10">
                         <tbody>
                             <ul>
-                                <li><b>Conference Area Chairs:</b> ICLR, AAAI, WACV, BMVC.
+                                <li><b>Conference Area Chairs:</b> ICLR, ACL, AAAI, WACV, BMVC.
                                 <li><b>Conference Reviewer:</b> CVPR, ICCV, ECCV, ICML, ICLR, NeurIPS, AAAI.
                                 <li><b>Journal Reviewer:</b> T-PAMI, IJCV, TIP, et.al.
-                                <li><b>Invited Talk:</b> SiamDW in CVPR2019 (<a href="https://www.bilibili.com/video/BV134411e7g1/?spm_id_from=333.337.search-card.all.click&vd_source=b7baadaad94318165650f979c0973100">极市平台</a>)
-                                <li><b>Invited Talk:</b> Ocean in ECCV2020 (<a href="https://www.bilibili.com/video/BV1354y1e7wU/?spm_id_from=333.337.search-card.all.click&vd_source=b7baadaad94318165650f979c0973100">极市平台</a>)
-                                <li> <b>Award:</b> National Scholarship for Ph.D. 
-                                <li> <b>Award:</b> National Scholarship for undergraduate. 
+                                <li><b>Award:</b> National Scholarship for both undergraduate and doctoral studies.</li>
                             </ul>
                         </tbody>
                     </table>
