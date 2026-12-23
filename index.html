@@ -56,9 +56,10 @@
                                     <p>
                                         <span style="color:red;">We are recruiting research interns.</span> If you are passionate about AI and eager to contribute to cutting-edge research, don’t hesitate to contact me (see email above). 
                                         I am committed to supporting exceptional individuals like you and helping you achieve your academic and professional goals.
+                                        Our main research areas include VLA, WAM, and RSI for autonomous driving; real-time and large-scale 3D scene reconstruction; agentic systems for embodied intelligence; and applications of AI agents.
                                     </p>
                                     <p>
-                                        <span style="color:red;">长期招聘远程科研实习生，需有一定AI基础。请参考上述小红书链接查看我和学生相处风格，希望有同频的学生。此外，具身智能方向也和合作公司共同招聘可转正入职的实习生。</span>
+                                        <span style="color:red;">长期招聘远程科研实习生，需有一定AI基础。请参考上述小红书链接查看我和学生相处风格，希望有同频的学生。主要招聘方向包括：自动驾驶 VLA、WAM 和 RSI，实时及大规模 3D 场景重建，具身智能 Agentic 系统，以及 Agentic 的各类应用方向。</span>
                                         
                                     </p>
                                     
@@ -73,6 +74,9 @@
                                 <td style="padding:20px;width:100%;vertical-align:middle">
                                     <h2 id="news">News</h2>
                                     <ul> 
+                                        <li><b>[2026.12]</b> 🎉 Our team received the Outstanding Open Source Award at the <a href="https://behavior.stanford.edu/challenge/index.html">2026 BEHAVIOR-1K Challenge</a>, organized by Fei-Fei Li's team at Stanford.</li>
+                                        <li><b>[2026.12]</b> 🎉 Serving as an Area Chair of ICCV 2027.</li>
+                                        <li><b>[2026.12]</b> 🎉 2 papers are accepted by AAAI 2027 and 6 papers are accepted by ICLR 2027! The AAAI papers cover autonomous driving scene reconstruction (<a href="https://arxiv.org/abs/2606.16960">SurroundNEXO</a>) and <a href="https://openreview.net/pdf?id=MX1jX9oJpH">autonomous driving world models</a>. The ICLR papers include world-model-augmented robot manipulation (<a href="https://arxiv.org/abs/2610.18568">WAVE-0</a>), vision-and-language navigation (<a href="https://arxiv.org/abs/2610.33546">MOON</a>), streaming 3D reconstruction for autonomous driving (<a href="https://arxiv.org/abs/2610.15112">Drive3R</a>), driving world-action models (<a href="https://arxiv.org/abs/2611.00044">SparseWAM</a>), and dynamic 3D Gaussian reconstruction for urban driving (<a href="https://openreview.net/forum?id=c8jn4gtPxK">TrajForward</a>).</li>
                                         <li><b>[2026.11]</b> 🎉 We won the closed-loop testing track for end-to-end driving models in high-fidelity Gaussian simulation at the OnSite National Autonomous Driving Challenge. The challenge is jointly guided by the National Natural Science Foundation of China and the China Society of Automotive Engineers.</li>
                                         <li><b>[2026.11]</b> 🎉 <a href="https://arxiv.org/abs/2611.09124" target="_blank" rel="noopener">A²-MEAS</a> ranked first among open-source methods on RoboTwin 2.0. In the <a href="https://behavior.stanford.edu/challenge/index.html">2026 BEHAVIOR Challenge</a>, organized by Fei-Fei Li’s team at Stanford, our A²-MEAS and A²-WLA entries placed fourth and fifth worldwide, respectively. We were the only university-led team in the top five.</li>
                                         <li><b>[2026.10]</b> 🎉 Serving as the Area Chair of ACL ARR.
@@ -151,7 +155,7 @@
             <div>
                 Chao Liang, Ke Chen, Fengxiaoxiao Li, Shibo Huang, Yufeng Sun, Zhaokai Yin, Jianhuan Lai, Haozhe Feng, Chenghuan Jia, <strong>Zhipeng Zhang<sup>&#x2709;</sup></strong>
             </div>
-            <em>arXiv, 2026</em>
+            <em>Tech Report, 2026</em>
             <p>We introduce A²-MEAS, a multi-agent framework for long-horizon robot manipulation. When execution goes off track, diagnostic agents use the robot’s observations and action history to guide its next attempt. The system achieves 95.05% average success on RoboTwin 2.0.</p>
         </td>
     </tr>
@@ -170,7 +174,7 @@
             <div>
                 Haomin Wang, Anqiong Ji, Ke Wang, Zhongshan Liu, Ru Ying, Ran Zheng, <strong>Zhipeng Zhang<sup>&#x2709;</sup></strong>
             </div>
-            <em>arXiv, 2026</em>
+            <em>ICLR, 2027</em>
             <p>We introduce WAVE-0, a vision-language-action policy that anticipates the effects of a planned action. A 257M-parameter world model predicts future visual features that guide action generation, yielding 91.47% success on RoboTwin 2.0.</p>
         </td>
     </tr>
@@ -189,8 +193,27 @@
             <div>
                 Jingmeng Zhou, Seson Sun, Binyao Xu, Lingming Zhang, Hanshi Wang, Fudong Ge, Weiming Hu, Jin Gao, <strong>Zhipeng Zhang<sup>&#x2709;</sup></strong>
             </div>
-            <em>arXiv, 2026</em>
+            <em>ICLR, 2027</em>
             <p>We present MOON, a method for recovering from wrong turns in vision-and-language navigation. A learned detector decides when to clear visual history and activate a recovery policy, improving success by 5.2 percentage points on R2R-CE and 6.0 points on English RxR-CE.</p>
+        </td>
+    </tr>
+
+    <!-- SparseWAM -->
+      <tr id="sparsewam" style="display: flex; align-items: stretch;">
+        <td style="padding: 20px; width: 25%; display: flex; align-items: center; justify-content: center;">
+            <div style="width: 100%;">
+                <img src="images/sparsewam.jpg" alt="SparseWAM architecture for joint prediction of driving scenes and trajectories." style="width: 100%; height: auto; object-fit: contain;">
+            </div>
+        </td>
+        <td style="padding: 20px; width: 75%; max-width: 75%; display: flex; flex-direction: column; justify-content: center;">
+            <a href="https://arxiv.org/abs/2611.00044">
+                <span class="papertitle">SparseWAM: Driving World-Action Models are Worth 16 Register Tokens</span>
+            </a>
+            <div>
+                Yixiang Yang, Lizhong Zhang, Xingyu Zhang, Zhiwen Chen, Jie Ling, Qiankun Yu, Xingliang Liu, Yang Lei, <strong>Zhipeng Zhang<sup>&#x2709;</sup></strong>
+            </div>
+            <em>ICLR, 2027</em>
+            <p><strong>SparseWAM</strong> jointly predicts future scenes and driving trajectories using just 16 register tokens per frame, enabling efficient world-model-based planning while retaining future prediction at inference.</p>
         </td>
     </tr>
 
@@ -227,7 +250,7 @@
             <div>
                 You Shen, <strong>Zhipeng Zhang</strong>, Yansong Qu, Liujuan Cao
             </div>
-            <em>arxiv, 2025</em>
+            <em>ICLR, 2026</em>
             <p><strong>FastVGGT</strong> observes strong similarity in attention maps and leverages it to design a training-free acceleration method for long-sequence 3D reconstruction, achieving up to 4× faster inference without sacrificing accuracy.</p>
         </td>
     </tr>
@@ -290,25 +313,6 @@
         </td>
     </tr>
     
-    <!-- CarGS -->
-    <tr style="display: flex; align-items: stretch;">
-        <td style="padding: 20px; width: 25%; display: flex; align-items: center; justify-content: center;">
-            <div style="width: 100%;">
-                <img src='images/cargs-1.png' style="width: 100%; height: auto; object-fit: contain;">
-            </div>
-        </td>
-        <td style="padding: 20px; width: 75%; max-width: 75%; display: flex; flex-direction: column; justify-content: center;">
-            <a href="https://www.arxiv.org/abs/2503.00881">
-                <span class="papertitle">Evolving High-Quality Rendering and Reconstruction in a Unified Framework with Contribution-Adaptive Regularization</span>
-            </a>
-            <div>
-                You Shen, <strong>Zhipeng Zhang*</strong>, Xinyang Li, Yansong Qu, Yu Lin, Shengchuan Zhang, Liujuan Cao
-            </div>
-            <em>CVPR, 2025</em>
-            <p><strong>CarGS</strong> simultaneously achieves promising performances in both scene reconstruction and novel view synthesis with a unified model, improving the quality of 3DGS.</p>
-        </td>
-    </tr>
-    
     <!-- DreamTrack -->
     <tr style="display: flex; align-items: stretch;">
         <td style="padding: 20px; width: 25%; display: flex; align-items: center; justify-content: center;">
@@ -325,44 +329,6 @@
             </div>
             <em>CVPR, 2025</em>
             <p><strong>DreamTrack</strong> shows the best performances in visual tracking by dreaming the future presentation with latent world model.</p>
-        </td>
-    </tr>
-    
-    <!-- Cycer -->
-    <tr style="display: flex; align-items: stretch;">
-        <td style="padding: 20px; width: 25%; display: flex; align-items: center; justify-content: center;">
-            <div style="width: 100%;">
-                <img src='images/cycer-1.png' style="width: 100%; height: auto; object-fit: contain;">
-            </div>
-        </td>
-        <td style="padding: 20px; width: 75%; max-width: 75%; display: flex; flex-direction: column; justify-content: center;">
-            <a href="https://link.springer.com/article/10.1007/s11263-024-02176-7">
-                <span class="papertitle">Cyclic Refiner: Object-Aware Temporal Representation Learning for Multi-View 3D Detection and Tracking</span>
-            </a>
-            <div>
-                Mingzhe Guo, <strong>Zhipeng Zhang*<sup>&#x2709;</sup></strong>, Liping Jing, Yuan He, Ke Wang, Heng Fan
-            </div>
-            <em>IJCV</em>
-            <p><strong>Cycer</strong> reduces false positives in BEV detection of autonomous driving by propagating results of t - 1 frame to t, which generates a mask to filter distractors in BEV representation.</p>
-        </td>
-    </tr>
-    
-    <!-- A-Teacher -->
-    <tr style="display: flex; align-items: stretch;">
-        <td style="padding: 20px; width: 25%; display: flex; align-items: center; justify-content: center;">
-            <div style="width: 100%;">
-                <img src='images/ateacher-1.png' style="width: 100%; height: auto; object-fit: contain;">
-            </div>
-        </td>
-        <td style="padding: 20px; width: 75%; max-width: 75%; display: flex; flex-direction: column; justify-content: center;">
-            <a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Wang_A-Teacher_Asymmetric_Network_for_3D_Semi-Supervised_Object_Detection_CVPR_2024_paper.pdf">
-                <span class="papertitle">A-Teacher: Asymmetric Network for 3D Semi-Supervised Object Detection</span>
-            </a>
-            <div>
-                Hanshi Wang, <strong>Zhipeng Zhang<sup>&#x2709;</sup></strong>, Jin Gao, Weiming Hu
-            </div>
-            <em>CVPR, 2023</em>
-            <p><strong>A-Teachers</strong> proposes the first online asymmetric framework for semi-supervised 3D LiDAR detection.</p>
         </td>
     </tr>
     
@@ -498,10 +464,18 @@
                     <table width="100%" align="center" border="0" cellpadding="10">
                         <tbody>
                             <ul>
-                                <li><b>Conference Area Chairs:</b> ICLR, ACL, AAAI, WACV, BMVC.
-                                <li><b>Conference Reviewer:</b> CVPR, ICCV, ECCV, ICML, ICLR, NeurIPS, AAAI.
+                                <li><b>Conference Area Chairs:</b> ICLR, ICCV, ACL, AAAI, WACV, BMVC, et al.
+                                <li><b>Conference Reviewer:</b> CVPR, ICCV, ECCV, ICML, ICLR, NeurIPS, AAAI, et al.
                                 <li><b>Journal Reviewer:</b> T-PAMI, IJCV, TIP, et.al.
-                                <li><b>Award:</b> National Scholarship for both undergraduate and doctoral studies.</li>
+                                <li><b>Awards:</b>
+                                    <ul>
+                                        <li>National Scholarship for both undergraduate and doctoral studies.</li>
+                                        <li>Outstanding Open Source Award, BEHAVIOR-1K Challenge 2026.</li>
+                                        <li>Top 3 in both the Driving with Language and Social Navigation tracks, RoboSense Challenge at IROS 2025.</li>
+                                        <li>1st place in the simulation phase of the AgiWorld Manipulation Track at IROS 2025.</li>
+                                        <li>National champion in the driving policy track using 3D Gaussian Splatting simulation, OnSite Autonomous Driving Challenge 2026.</li>
+                                    </ul>
+                                </li>
                             </ul>
                         </tbody>
                     </table>
